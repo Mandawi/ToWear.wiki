@@ -1,4 +1,4 @@
-A quick overview
+> A quick overview
 ***
 ## User-Interface Vision
 * User signs up for the app (email, username, password, zip code)
@@ -23,7 +23,7 @@ A quick overview
 * User presses one button every day to get a suggestion of what they should wear
 * The suggestions are made using the user’s closet, the user’s predicted desired temperature, and the user’s predicted warmth coefficients (more on that soon)
 * The suggestions are in the form of a list of lists, where the outer list includes four elements representing head, top, bottom, and feet. The inner lists include the suggested garment combination
-* Example: [['pom pom hat’], ['winter coat’], ['jeans', 'shorts’], ['sneakers and light socks’]]
+* Example: [ ['pom pom hat’], ['winter coat’], ['jeans', 'shorts’], ['sneakers and light socks’] ]
 ***
 ## User’s Desired Temperature
 * This involves the concept that each user has a desired temperature they want to be at. Some people get warm faster than others. Their desired temperature could be as low as 90 Fahrenheit. Other people are always cold. Their desired temperature could be as high as 110 Fahrenheit.
@@ -53,7 +53,7 @@ Math (2/2)
 Temperature: 22
 * Secret Coefficients are .05 .35 .35 .25
 * Desired temperature is 100
-* Suggested outfit: [['beanie'] ['winter coat’, ‘long sleeve shirt’] ['jeans', 'shorts’] ['winter boots and thick socks’]]
+* Suggested outfit: [ ['beanie'] ['winter coat’, ‘long sleeve shirt’] ['jeans', 'shorts’] ['winter boots and thick socks’] ]
 * [2, 7, 7, 6]
 ***
 ## Training
