@@ -1,5 +1,3 @@
-# **THE WIKI**
-# ToWear
 A quick overview
 ***
 ## User-Interface Vision
