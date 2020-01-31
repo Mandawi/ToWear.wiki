@@ -1,4 +1,4 @@
-![ToWear Logo](https://github.com/Mandawi/ToWear/blob/master/static/freepik-logo.ico)
+# **THE WIKI**
 # ToWear
 A quick overview
 ***
