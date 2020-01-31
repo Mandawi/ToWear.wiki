@@ -1,0 +1,1 @@
+See this in a [nicer pdf format](https://github.com/Mandawi/ToWear/blob/master/ToWear.pdf) or check out the [README](https://github.com/Mandawi/ToWear/blob/master/README.md) for more general information.
