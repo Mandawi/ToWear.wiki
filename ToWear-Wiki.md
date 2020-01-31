@@ -43,7 +43,7 @@
 * If the person’s coefficients are [0.1, 0.4, 0.4, 0.1], then we multiply 40 by each one of these coefficients and get [4, 16, 16, 4] as the perfect outfit, which accurately adds up to 40
 * Note: all temperature is scaled to a number between 0 and 40
 ***
-Math (2/2)
+## Math (2/2)
 * Perfect Outfit Temperature = Desired Temperature – Outside Temperature
 * If the weather outside is 60, and the user’s desired temperature is 100, we need an outfit with warmth of 40
 * Scaled by 40/134, the weather outside is 17.91, the desired temperature is 29.86, and the outfit warmth is 11.94
@@ -68,5 +68,5 @@ Temperature: 22
 * Charge for allowing users to interact with other users with the same desired temperature and warmth coefficients so that they can share outfit ideas!
 ***
 ## TODO
-[Main to do list](https://github.com/Mandawi/ToWear/projects/1)
-[Feature to do list](https://github.com/Mandawi/ToWear/projects/2)
+* [Main to do list](https://github.com/Mandawi/ToWear/projects/1)
+* [Feature to do list](https://github.com/Mandawi/ToWear/projects/2)
